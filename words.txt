@@ -1,0 +1,10 @@
+apple
+banana
+kiwi
+strawberry
+mango
+developer
+algorithm
+python
+flask
+fastapi
